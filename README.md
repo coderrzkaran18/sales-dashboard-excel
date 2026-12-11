@@ -35,7 +35,10 @@ These slicers allow dynamic dashboard interaction.
 To analyze sales data and build an interactive dashboard for business insights.
 
 ## 🔹 Author
-Karan Kumar Chauhan  
-B.Tech CSE-DS  
+
+**Karan Kumar Chauhan**
+
+- GitHub: [@coderrzkaran18](https://github.com/coderrzkaran18)
+- LinkedIn: [Karan Chauhan](https://linkedin.com/in/krn18)
 
 
